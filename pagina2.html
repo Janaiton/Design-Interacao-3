@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Projeto — Página 2</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="module" src="./components/header.js"></script>
+  <script type="module" src="./components/menu.js"></script>
+  <script type="module" src="./components/footer.js"></script>
+  <script type="module" src="./js/pagina2.js"></script>
+</head>
+<body>
+  <meu-header></meu-header>
+  <meu-menu active="pagina2"></meu-menu>
+
+  <main id="main">
+    <section class="container">
+      <h2>Resultados de 3 APIs (Promise.all)</h2>
+      <p>Abaixo 3 requisições simultâneas com <code>Promise.all</code>. As APIs usadas:</p>
+      <ul>
+        <li>SWAPI (Star Wars)</li>
+        <li>JSONPlaceholder (fake todos)</li>
+        <li>BrasilAPI (bancos)</li>
+      </ul>
+
+      <div id="resultadoAll" class="resultado" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <meu-footer></meu-footer>
+</body>
+</html>

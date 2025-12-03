@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Projeto — Página 1 (Consulta CEP)</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="module" src="./components/header.js"></script>
+  <script type="module" src="./components/menu.js"></script>
+  <script type="module" src="./components/footer.js"></script>
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+  <meu-header></meu-header>
+  <meu-menu active="home"></meu-menu>
+
+  <main id="main">
+    <section class="container">
+      <h2>Consultar CEP (exemplo de envio de dados para API)</h2>
+      <p>Insira um CEP válido (somente números). O site irá consultar a <strong>BrasilAPI - CEP</strong> e mostrar o resultado.</p>
+
+      <form id="cepForm" novalidate>
+        <label for="cep">CEP:</label>
+        <input id="cep" name="cep" type="text" inputmode="numeric" pattern="\d{8}" maxlength="8" required placeholder="ex: 01001000">
+        <button type="submit">Consultar CEP</button>
+      </form>
+
+      <div id="cepResultado" class="resultado" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <meu-footer></meu-footer>
+</body>
+</html>
